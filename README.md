@@ -18,7 +18,7 @@
 
 <div align="center">
 
-# @XuRzzOffc/XuRzzBaileys
+# @XuRzzOffc/Baileys
 
 A WebSocket-based library for interacting with WhatsApp Web — a fork of
 [Baileys](https://github.com/WhiskeySockets/Baileys) with additional socket layers

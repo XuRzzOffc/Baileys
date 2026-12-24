@@ -1,5 +1,5 @@
 {
-  "name": "@XuRzzOffc/baileys",
+  "name": "@XuRzzOffc/Baileys",
   "type": "module",
   "version": "2.0.1",
   "description": "WaBail — XuRzzOffc fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs and SQLite auth state",
@@ -14,10 +14,10 @@
     "wabail",
     "whatsapp-bot"
   ],
-  "homepage": "https://github.com/NazCodexID/NxBaileys",
+  "homepage": "https://github.com/XuRzzOffc/Baileys",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NazCodexID/NxBaileys.git"
+    "url": "git+https://github.com/XuRzzOffc/Baileys.git"
   },
   "license": "MIT",
   "author": "XuRzzOffc",
@@ -150,7 +150,7 @@
     "node": ">=20.0.0"
   },
   "bugs": {
-    "url": "https://github.com/NazCodexID/NxBaileys/issues"
+    "url": "https://github.com/XuRzzOffc/Baileys/issues"
   },
   "contributors": [
     "WhiskeySockets (original Baileys authors)"

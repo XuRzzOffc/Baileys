@@ -75,7 +75,7 @@ Install from GitHub under the original package name, so existing imports keep wo
 ```json
 {
   "dependencies": {
-    "@whiskeysockets/baileys": "github:XuRzzOffc/XuRzzBails"
+    "@whiskeysockets/baileys": "github:XuRzzOffc/Baileys"
   }
 }
 ```
@@ -88,13 +88,13 @@ npm install
 
 ```bash
 # From the npm registry (once published)
-npm install @XuRzzOffc/baileys
+npm install @XuRzzOffc/Baileys
 
 # Directly from GitHub
-npm install github:XuRzzOffc/XuRzzBails
+npm install github:XuRzzOffc/Baileys
 
 # Pin a branch or commit
-npm install github:XuRzzOffc/XuRzzBails#main
+npm install github:XuRzzOffc/Baileys#main
 ```
 
 If you install under another package name, use that name in your imports.
@@ -160,7 +160,7 @@ client.ev.on('creds.update', saveCreds)
 if (!client.authState?.creds?.registered) {
   const number = '628XXXXXXXXXX' // international format, without '+'
   const code = await client.requestPairingCode(number)
-  // custom 8-character code: client.requestPairingCode(number, 'YYYYYYYY')
+  // custom 8-character code: client.requestPairingCode(number, 'KLTRTOP1')
   console.log('Pairing code:', code)
 }
 ```

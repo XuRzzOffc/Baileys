@@ -439,3 +439,4 @@ Thanks to [@pokearaujo](https://github.com/pokearaujo/multidevice) for notes on 
 [@Rhymen](https://github.com/Rhymen/go-whatsapp/) for the Go implementation.
 
 Released under the MIT license; see [LICENSE](LICENSE) for the full text and copyright notices.
+

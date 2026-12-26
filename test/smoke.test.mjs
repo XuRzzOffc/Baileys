@@ -28,7 +28,7 @@ test('core public exports are present', () => {
 });
 
 test('XuRzzOffc browser identity', () => {
-    assert.equal(baileys.Browsers.XuRzzOffc('Chrome')[0], 'XuRzzOffc');
+    assert.equal(baileys.Browsers.xurzzoffc('Chrome')[0], 'XurRzzOffc');
 });
 
 test('DisconnectReason values are stable', () => {
